@@ -1,0 +1,505 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechShop - Portfolio UI/UX Case Study</title>
+    <!-- Tải Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap" rel="stylesheet">
+    <style>
+        /* Thiết lập font Inter */
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f7f7f7;
+            /* Nền sáng nhạt */
+            color: #1c4587;
+            /* Chữ tối */
+        }
+
+        /* Màu xanh công nghệ chính - Electric Blue (Phù hợp với hình ảnh) */
+        .tech-blue-text {
+            color: #1c4587;
+        }
+
+        /* blue-600 */
+        .tech-blue-bg {
+            background-color: #1c4587;
+        }
+
+        .tech-blue-border {
+            border-color: #1c4587;
+        }
+
+        .tech-blue-hover:hover {
+            background-color: #1d4ed8;
+        }
+
+        /* blue-700 */
+        /* Hiệu ứng bóng nổi bật cho UI di động */
+        .shadow-ui-blue {
+            box-shadow: 0 10px 20px rgba(37, 99, 235, 0.25);
+        }
+
+        /* Style cho Bottom Nav Bar nổi bật */
+        .bottom-nav-container {
+            position: relative;
+            height: 64px;
+            background-color: white;
+            border-top-left-radius: 30px;
+            border-top-right-radius: 30px;
+            box-shadow: 0 -4px 10px rgba(0, 0, 0, 0.1);
+        }
+
+        .center-button {
+            position: absolute;
+            top: -20px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 70px;
+            height: 70px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 4px 15px rgba(37, 99, 235, 0.6);
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+
+        <!-- HEADER / HERO SECTION -->
+        <header class="text-center mb-16 pt-8">
+            <h1 class="text-6xl sm:text-7xl font-extrabold mb-4 leading-tight">
+                <span class="tech-blue-text">TechShop</span>
+            </h1>
+            <p class="text-xl text-gray-600 mb-2">Case Study: Thiết kế UI/UX Ứng dụng Thương mại Điện tử</p>
+            <p class="text-lg font-medium text-gray-500">Công cụ: Figma | Tone màu chủ đạo: Xanh Dương Công Nghệ</p>
+        </header>
+
+        <!-- PROJECT OVERVIEW -->
+        <section class="mb-16 bg-white p-8 rounded-xl shadow-lg">
+            <h2 class="text-3xl font-bold mb-4 tech-blue-text">1. Tổng quan Dự án</h2>
+            <div class="grid md:grid-cols-3 gap-8 text-gray-700">
+                <div>
+                    <h3 class="text-xl font-semibold mb-2">Mục tiêu</h3>
+                    <p>Thiết kế một ứng dụng mua sắm thiết bị điện tử di động (mobile-first) với giao diện hiện đại, tối
+                        ưu hóa trải nghiệm người dùng (UX) trong việc tìm kiếm, xem chi tiết sản phẩm và thanh toán.</p>
+                </div>
+                <div>
+                    <h3 class="text-xl font-semibold mb-2">Vai trò</h3>
+                    <p>Nhà thiết kế UI/UX (Nghiên cứu, Wireframing, Prototyping, Hệ thống Thiết kế).</p>
+                </div>
+                <div>
+                    <h3 class="text-xl font-semibold mb-2">Thách thức</h3>
+                    <p>Cân bằng giữa việc trình bày chi tiết sản phẩm công nghệ (thông số phức tạp) và giữ cho giao diện
+                        gọn gàng, trực quan, dễ sử dụng, đồng thời xây dựng một hệ thống nhận diện thương hiệu rõ ràng.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- DESIGN SYSTEM & COLOR PALETTE -->
+        <section class="mb-16">
+            <h2 class="text-3xl font-bold mb-6 tech-blue-text text-center">2. Hệ thống Thiết kế & Màu sắc</h2>
+            <div class="bg-white p-8 rounded-xl shadow-lg">
+                <h3 class="text-2xl font-semibold mb-4 text-gray-800">Bảng màu Xanh Dương Chủ Đạo</h3>
+                <div class="grid grid-cols-2 md:grid-cols-5 gap-4">
+                    <!-- Màu nền sáng -->
+                    <div class="p-4 rounded-lg bg-[#f7f7f7] text-center shadow-md border">
+                        <div class="w-full h-12 bg-[#f7f7f7] rounded mb-2 border border-gray-300"></div>
+                        <p class="text-sm font-medium text-gray-600">Nền Chính</p>
+                        <p class="text-xs text-gray-500">#F7F7F7</p>
+                    </div>
+                    <!-- Màu đối tượng/Thẻ -->
+                    <div class="p-4 rounded-lg bg-white text-center shadow-md border">
+                        <div class="w-full h-12 bg-white rounded mb-2 border border-gray-300"></div>
+                        <p class="text-sm font-medium text-gray-800">Bề mặt (Cards)</p>
+                        <p class="text-xs text-gray-500">#FFFFFF</p>
+                    </div>
+                    <!-- Màu Chủ Đạo (Accent) -->
+                    <div class="p-4 rounded-lg text-center shadow-md" style="background-color: #1c4587;">
+                        <div class="w-full h-12 rounded mb-2 shadow-md" style="background-color: #1c4587;"></div>
+                        <p class="text-sm font-medium text-white">Xanh Công Nghệ</p>
+                        <p class="text-xs text-gray-200">#1c4587</p>
+                    </div>
+
+                    <!-- Màu Xanh Nhấn Phụ (Lựa chọn) -->
+                    <div class="p-4 rounded-lg bg-blue-100 text-center shadow-md">
+                        <div class="w-full h-12 bg-blue-100 rounded mb-2 border border-blue-300"></div>
+                        <p class="text-sm font-medium text-gray-700">Xanh Nhấn Phụ</p>
+                        <p class="text-xs text-gray-500">#DBEAFE</p>
+                    </div>
+                    <!-- Màu Nhấn Phụ (Ví dụ: Icon) -->
+                    <div class="p-4 rounded-lg bg-gray-600 text-center shadow-md">
+                        <div class="w-full h-12 bg-gray-600 rounded mb-2"></div>
+                        <p class="text-sm font-medium text-white">Icon/Text</p>
+                        <p class="text-xs text-gray-200">#4B5563</p>
+                    </div>
+                </div>
+
+                <h3 class="text-2xl font-semibold mt-8 mb-4 text-gray-800">Typography (Inter)</h3>
+                <p class="text-4xl font-extrabold tech-blue-text mb-2">TechShop: Tiêu đề H1</p>
+                <p class="text-2xl font-bold text-gray-800 mb-2">Sản phẩm nổi bật: Tiêu đề H2</p>
+                <p class="text-base text-gray-500">Font Inter được chọn vì độ rõ ràng, hiện đại, phù hợp với ứng dụng
+                    công nghệ, dễ dàng đọc trên nền sáng.</p>
+            </div>
+        </section>
+
+        <!-- KEY SCREENS MOCKUP (Dựa trên hình ảnh giao diện) -->
+        <section class="mb-16">
+            <h2 class="text-3xl font-bold mb-8 tech-blue-text text-center">3. Các Màn hình Chính (Key Screens)</h2>
+
+            <div class="space-y-12">
+
+                <!-- Màn hình Đăng nhập (Login Screen) - Dựa trên image_814f1b.png -->
+                <div class="bg-white p-8 rounded-xl shadow-lg">
+                    <h3 class="text-2xl font-semibold mb-4 text-gray-800">3.1. Màn hình Đăng nhập & Đăng ký</h3>
+                    <p class="text-gray-600 mb-6">Thiết kế hiện đại, sạch sẽ với minh họa công nghệ thu hút. Nút CTA
+                        lớn, màu xanh dương, tối ưu hóa cho quá trình xác thực nhanh chóng.</p>
+
+                    <!-- Mockup Login -->
+                    <div class="flex justify-center">
+                        <div class="w-full max-w-sm bg-white p-4 rounded-3xl border-4 border-gray-200 shadow-ui-blue">
+                            <!-- Header -->
+                            <div class="flex justify-between items-center mb-6">
+                                <svg class="w-6 h-6 text-gray-500 cursor-pointer" fill="none" stroke="currentColor"
+                                    viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                        d="M6 18L18 6M6 6l12 12"></path>
+                                </svg>
+                                <h4 class="text-lg font-semibold text-gray-800">Đăng nhập</h4>
+                                <div></div>
+                            </div>
+                            <!-- Illustration Placeholder -->
+                            <div
+                                class="h-40 bg-gray-100 rounded-xl mb-8 flex items-center justify-center text-xs text-gray-500 border border-gray-300">
+                                [Minh họa Thiết bị Công nghệ]
+                            </div>
+
+                            <div class="px-2">
+                                <h4 class="text-3xl font-bold text-gray-800 mb-2">Đăng nhập</h4>
+                                <p class="text-sm text-gray-500 mb-6">Chưa có tài khoản? <span
+                                        class="tech-blue-text font-semibold cursor-pointer">Đăng kí ngay</span></p>
+
+                                <!-- Input Fields -->
+                                <input type="text" placeholder="Tài khoản"
+                                    class="w-full p-4 mb-4 border border-gray-300 rounded-xl focus:border-blue-500 focus:ring-1 focus:ring-blue-500 outline-none">
+                                <div class="relative mb-6">
+                                    <input type="password" placeholder="Mật khẩu"
+                                        class="w-full p-4 border border-gray-300 rounded-xl focus:border-blue-500 focus:ring-1 focus:ring-blue-500 outline-none">
+                                    <span
+                                        class="absolute right-4 top-1/2 transform -translate-y-1/2 text-gray-400 cursor-pointer">
+                                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"
+                                            xmlns="http://www.w3.org/2000/svg">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                                d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"></path>
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                                d="M2.458 12C3.732 7.943 7.523 5 12 5c4.477 0 8.268 2.943 9.542 7-1.274 4.057-5.065 7-9.542 7-4.477 0-8.268-2.943-9.542-7z">
+                                            </path>
+                                        </svg>
+                                    </span>
+                                </div>
+                                <p class="text-sm text-right tech-blue-text cursor-pointer mb-6">Quên mật khẩu?</p>
+
+                                <!-- CTA Buttons -->
+                                <button
+                                    class="w-full py-4 tech-blue-bg text-white font-bold rounded-xl shadow-md shadow-blue-500/50 tech-blue-hover transition duration-200 mb-3">
+                                    Đăng nhập
+                                </button>
+                                <p class="text-center text-gray-400 mb-3">Hoặc</p>
+                                <button
+                                    class="w-full py-4 bg-white text-gray-700 font-bold border border-gray-300 rounded-xl flex items-center justify-center shadow-md hover:bg-gray-50 transition duration-200">
+                                    <svg class="w-5 h-5 mr-3" viewBox="0 0 24 24" fill="currentColor"
+                                        xmlns="http://www.w3.org/2000/svg">
+                                        <path
+                                            d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 3.75c1.875 0 3.483.75 4.617 1.95l-2.617 2.617c-.525-.483-1.167-.75-2-.75-2.067 0-3.75 1.683-3.75 3.75s1.683 3.75 3.75 3.75c1.617 0 2.7-.833 3.15-2.083H12v-3.75h7.5v3.917c-.125 3.825-3.325 6.708-7.5 6.708-4.967 0-9-4.033-9-9s4.033-9 9-9z"
+                                            fill="#4285F4" />
+                                    </svg>
+                                    Continue with Google
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+
+                <!-- Màn hình Trang chủ & Danh sách Sản phẩm (Product Listing) - Dựa trên image_815e23.jpg & image_814f9a.jpg -->
+                <div class="bg-white p-8 rounded-xl shadow-lg">
+                    <h3 class="text-2xl font-semibold mb-4 text-gray-800">3.2. Màn hình Trang chủ & Danh sách Sản phẩm
+                    </h3>
+                    <p class="text-gray-600 mb-6">Giao diện phân cấp rõ ràng (Danh mục > Sản phẩm mới > Sản phẩm theo
+                        Hãng). Sử dụng Bottom Navigation Bar nổi bật, tập trung vào tính năng Giỏ hàng và Trang chủ.</p>
+
+                    <!-- Mockup Product Listing -->
+                    <div class="flex justify-center">
+                        <div
+                            class="w-full max-w-sm bg-white rounded-3xl border-4 border-gray-200 shadow-ui-blue relative overflow-hidden pb-16">
+
+                            <!-- Header & Cart -->
+                            <div class="flex justify-between items-center p-4">
+                                <h4 class="text-xl font-bold tech-blue-text flex items-center">
+                                    <svg class="w-6 h-6 mr-1" fill="currentColor" viewBox="0 0 24 24"
+                                        xmlns="http://www.w3.org/2000/svg">
+                                        <path
+                                            d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 15v-4H8l5-6v4h3l-5 6z" />
+                                    </svg>
+                                    TechShop
+                                </h4>
+                                <button
+                                    class="tech-blue-bg text-white px-3 py-1 rounded-full text-sm font-semibold flex items-center hover:bg-blue-700 transition">
+                                    <svg class="w-4 h-4 mr-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"
+                                        xmlns="http://www.w3.org/2000/svg">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                            d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.293 2.293c-.63.63-.184 1.707.707 1.707H17m0 0a2 2 0 100 4 2 2 0 000-4zm-8 2a2 2 0 11-4 0 2 2 0 014 0z">
+                                        </path>
+                                    </svg>
+                                    Giỏ hàng
+                                </button>
+                            </div>
+
+                            <div class="p-4">
+                                <!-- Categories Section -->
+                                <h4 class="text-lg font-bold text-gray-800 mb-3">Danh mục sản phẩm</h4>
+                                <div class="grid grid-cols-4 gap-3 mb-6">
+                                    <!-- Category Items -->
+                                    <div class="p-2 tech-blue-bg/10 rounded-lg text-center cursor-pointer">
+                                        <svg class="w-6 h-6 mx-auto mb-1 tech-blue-text" fill="none"
+                                            stroke="currentColor" viewBox="0 0 24 24"
+                                            xmlns="http://www.w3.org/2000/svg">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                                d="M9.75 17L9 20l-1 1h8l-1-1-1.75-3M3 17h18M5 17a3 3 0 013-3h8a3 3 0 013 3M6 14h12M13 10V4H9v6">
+                                            </path>
+                                        </svg>
+                                        <p class="text-xs text-gray-700">Laptop</p>
+                                    </div>
+                                    <div class="p-2 tech-blue-bg/10 rounded-lg text-center cursor-pointer">
+                                        <svg class="w-6 h-6 mx-auto mb-1 tech-blue-text" fill="none"
+                                            stroke="currentColor" viewBox="0 0 24 24"
+                                            xmlns="http://www.w3.org/2000/svg">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                                d="M10 20a10 10 0 100-20 10 10 0 000 20zm0-16a6 6 0 110 12 6 6 0 010-12z">
+                                            </path>
+                                        </svg>
+                                        <p class="text-xs text-gray-700">Laptop Gaming</p>
+                                    </div>
+                                    <div class="p-2 tech-blue-bg/10 rounded-lg text-center cursor-pointer">
+                                        <svg class="w-6 h-6 mx-auto mb-1 tech-blue-text" fill="none"
+                                            stroke="currentColor" viewBox="0 0 24 24"
+                                            xmlns="http://www.w3.org/2000/svg">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                                d="M9 19V5l7 7-7 7z"></path>
+                                        </svg>
+                                        <p class="text-xs text-gray-700">PC</p>
+                                    </div>
+                                    <div class="p-2 tech-blue-bg/10 rounded-lg text-center cursor-pointer">
+                                        <svg class="w-6 h-6 mx-auto mb-1 tech-blue-text" fill="none"
+                                            stroke="currentColor" viewBox="0 0 24 24"
+                                            xmlns="http://www.w3.org/2000/svg">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                                d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"></path>
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                                d="M2.458 12C3.732 7.943 7.523 5 12 5c4.477 0 8.268 2.943 9.542 7-1.274 4.057-5.065 7-9.542 7-4.477 0-8.268-2.943-9.542-7z">
+                                            </path>
+                                        </svg>
+                                        <p class="text-xs text-gray-700">Monitor</p>
+                                    </div>
+                                </div>
+
+                                <!-- New Products Section -->
+                                <div class="flex justify-between items-center mb-3">
+                                    <h4 class="text-lg font-bold text-gray-800">Sản phẩm mới</h4>
+                                    <p class="text-sm tech-blue-text font-medium cursor-pointer">Xem tất cả</p>
+                                </div>
+                                <div class="flex space-x-3 overflow-x-auto pb-3 mb-6">
+                                    <!-- Card 1 -->
+                                    <div class="min-w-[150px] bg-white rounded-xl p-3 shadow-md border border-gray-100">
+                                        <div
+                                            class="h-24 bg-gray-100 rounded mb-2 flex items-center justify-center text-xs text-gray-500">
+                                        </div>
+                                        <p class="font-semibold text-gray-800 text-sm truncate">EX DISPLAY : MSI Pro 16
+                                            Flex-036AU 15.6</p>
+                                        <p class="text-red-500 font-bold text-base">16.000.000 VNĐ</p>
+                                    </div>
+                                    <!-- Card 2 -->
+                                    <div class="min-w-[150px] bg-white rounded-xl p-3 shadow-md border border-gray-100">
+                                        <div
+                                            class="h-24 bg-gray-100 rounded mb-2 flex items-center justify-center text-xs text-gray-500">
+                                        </div>
+                                        <p class="font-semibold text-gray-800 text-sm truncate">Dell XPS 15 Core i7 Gen
+                                            13 15.6"</p>
+                                        <p class="text-red-500 font-bold text-base">32.500.000 VNĐ</p>
+                                    </div>
+                                    <!-- Card 3 -->
+                                    <div class="min-w-[150px] bg-white rounded-xl p-3 shadow-md border border-gray-100">
+                                        <div
+                                            class="h-24 bg-gray-100 rounded mb-2 flex items-center justify-center text-xs text-gray-500">
+                                        </div>
+                                        <p class="font-semibold text-gray-800 text-sm truncate">Card đồ họa RTX 4090
+                                            Gaming X Trio</p>
+                                        <p class="text-red-500 font-bold text-base">49.000.000 VNĐ</p>
+                                    </div>
+                                </div>
+
+                                <!-- Banner Section (Laptops) -->
+                                <div class="h-24 bg-gray-900 rounded-xl mb-6 flex flex-col justify-center items-center text-white p-4"
+                                    style="background-image: url('https://placehold.co/400x100/1f2937/a5b4fc?text=Laptops'); background-size: cover; background-position: center;">
+                                    <h4 class="text-xl font-bold">Laptops</h4>
+                                    <p class="text-sm text-gray-300">Xem tất cả các sản phẩm</p>
+                                </div>
+
+                                <!-- Product By Brand -->
+                                <div class="flex space-x-3 overflow-x-auto pb-3 mb-6">
+                                    <span
+                                        class="px-4 py-1 tech-blue-bg text-white rounded-full text-sm font-medium whitespace-nowrap shadow-md cursor-pointer">MSI</span>
+                                    <span
+                                        class="px-4 py-1 bg-gray-100 text-gray-700 rounded-full text-sm font-medium whitespace-nowrap border cursor-pointer">Acer</span>
+                                    <span
+                                        class="px-4 py-1 bg-gray-100 text-gray-700 rounded-full text-sm font-medium whitespace-nowrap border cursor-pointer">Lenovo</span>
+                                    <span
+                                        class="px-4 py-1 bg-gray-100 text-gray-700 rounded-full text-sm font-medium whitespace-nowrap border cursor-pointer">Asus</span>
+                                </div>
+                                <!-- Laptop Listing Grid -->
+                                <div class="grid grid-cols-2 gap-4">
+                                    <!-- Card 1 -->
+                                    <div class="bg-white rounded-xl p-3 shadow-md border border-gray-100">
+                                        <div
+                                            class="h-24 bg-gray-100 rounded mb-2 flex items-center justify-center text-xs text-gray-500">
+                                        </div>
+                                        <p class="font-semibold text-gray-800 text-sm truncate">EX DISPLAY : MSI Pro 16
+                                            Flex-036AU 15.6</p>
+                                        <p class="text-red-500 font-bold text-lg">16.000.000 VNĐ</p>
+                                    </div>
+                                    <!-- Card 2 -->
+                                    <div class="bg-white rounded-xl p-3 shadow-md border border-gray-100">
+                                        <div
+                                            class="h-24 bg-gray-100 rounded mb-2 flex items-center justify-center text-xs text-gray-500">
+                                        </div>
+                                        <p class="font-semibold text-gray-800 text-sm truncate">EX DISPLAY : MSI Pro 16
+                                            Flex-036AU 15.6</p>
+                                        <p class="text-red-500 font-bold text-lg">16.000.000 VNĐ</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Bottom Navigation -->
+                            <div
+                                class="bottom-nav-container absolute bottom-0 w-full flex justify-around items-center px-4">
+                                <svg class="w-7 h-7 text-gray-500 cursor-pointer" fill="none" stroke="currentColor"
+                                    viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                        d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path>
+                                </svg>
+
+                                <div class="center-button tech-blue-bg">
+                                    <svg class="w-8 h-8 text-white" fill="currentColor" viewBox="0 0 24 24"
+                                        xmlns="http://www.w3.org/2000/svg">
+                                        <path
+                                            d="M10.707 2.293a1 1 0 00-1.414 0l-7 7a1 1 0 001.414 1.414L4 10.414V17a1 1 0 001 1h2a1 1 0 001-1v-5a1 1 0 011-1h2a1 1 0 011 1v5a1 1 0 001 1h2a1 1 0 001-1v-6.586l.293.293a1 1 0 001.414-1.414l-7-7z">
+                                        </path>
+                                    </svg>
+                                </div>
+
+                                <svg class="w-7 h-7 text-gray-500 cursor-pointer" fill="none" stroke="currentColor"
+                                    viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                        d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z"></path>
+                                </svg>
+                            </div>
+                            <!-- Padding cho bottom nav bar -->
+                            <div class="h-16"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Màn hình Chi tiết Sản phẩm (Product Detail) -->
+                <div class="bg-white p-8 rounded-xl shadow-lg">
+                    <h3 class="text-2xl font-semibold mb-4 text-gray-800">3.3. Màn hình Chi tiết Sản phẩm</h3>
+                    <p class="text-gray-600 mb-6">Trình bày thông số kỹ thuật (Spec) rõ ràng. Nút CTA được thiết kế nổi
+                        bật, sử dụng màu xanh dương chủ đạo để tối ưu hóa hành động mua hàng.</p>
+
+                    <!-- Mockup Product Detail -->
+                    <div class="flex justify-center">
+                        <div class="w-full max-w-sm bg-white p-4 rounded-3xl border-4 border-gray-200 shadow-ui-blue">
+                            <!-- Image Gallery Placeholder -->
+                            <div
+                                class="h-48 bg-gray-100 rounded-xl mb-4 flex items-center justify-center text-sm text-gray-500 border border-gray-300">
+                                [Image Gallery/Carousel Sản phẩm]
+                            </div>
+
+                            <div class="px-2">
+                                <h4 class="text-2xl font-bold text-gray-800 mb-1">Xiaomi 14 Ultra (512GB)</h4>
+                                <div class="flex justify-between items-end mb-4">
+                                    <div class="flex items-center text-yellow-400 text-sm">
+                                        <span class="mr-1">★★★★★</span> 4.7 (2.8k đánh giá)
+                                    </div>
+                                    <p class="text-3xl font-extrabold text-red-500">29.990.000₫</p>
+                                </div>
+
+                                <!-- Tabs/Sections -->
+                                <div class="flex space-x-4 border-b border-gray-200 mb-4">
+                                    <span
+                                        class="pb-2 border-b-2 tech-blue-border tech-blue-text font-semibold cursor-pointer">Chi
+                                        tiết</span>
+                                    <span class="pb-2 text-gray-500 hover:text-gray-700 cursor-pointer">Thông số</span>
+                                    <span class="pb-2 text-gray-500 hover:text-gray-700 cursor-pointer">Đánh giá</span>
+                                </div>
+
+                                <!-- Description Snippet -->
+                                <p class="text-gray-600 text-sm mb-6">
+                                    Màn hình: 6.73 inch, AMOLED, 120Hz. Chip: Snapdragon 8 Gen 3. Camera: Hệ thống Leica
+                                    quang học tiên tiến. Thiết kế tối giản, sang trọng, mang lại hiệu suất tuyệt vời.
+                                </p>
+
+                                <!-- CTA Section (Bottom Sticky Bar representation) -->
+                                <div class="p-4 -mx-4 -mb-4 bg-white flex space-x-3 border-t border-gray-100">
+                                    <button
+                                        class="flex-1 py-3 tech-blue-bg text-white font-bold rounded-xl shadow-md shadow-blue-500/50 tech-blue-hover transition duration-200">
+                                        Thêm vào Giỏ hàng
+                                    </button>
+                                    <button
+                                        class="w-1/4 py-3 bg-gray-200 text-gray-800 font-bold rounded-xl hover:bg-gray-300 transition duration-200">
+                                        <svg class="w-6 h-6 mx-auto" fill="none" stroke="currentColor"
+                                            viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                                d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z">
+                                            </path>
+                                        </svg>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- LEARNINGS & CONCLUSION -->
+        <section class="mb-12 bg-white p-8 rounded-xl shadow-lg">
+            <h2 class="text-3xl font-bold mb-4 tech-blue-text">4. Bài học Rút ra</h2>
+            <ul class="list-disc list-inside space-y-3 text-gray-700">
+                <li><strong class="text-gray-900">Tính nhất quán Màu sắc:</strong> Chuyển sang màu Xanh Dương đậm (Blue
+                    600) tạo cảm giác mạnh mẽ, đáng tin cậy và hiện đại hơn cho ứng dụng công nghệ.</li>
+                <li><strong class="text-gray-900">Thiết kế Mobile-First:</strong> Tập trung vào Bottom Navigation Bar
+                    nổi bật và các thẻ sản phẩm lớn, rõ ràng (Grid view) để tối ưu hóa trải nghiệm vuốt và chạm trên di
+                    động.</li>
+                <li><strong class="text-gray-900">Tối ưu hóa CTA:</strong> Sử dụng màu Xanh Dương làm màu chính cho các
+                    nút hành động (Đăng nhập, Thêm giỏ hàng) để tăng tỷ lệ chuyển đổi. Giá bán được nhấn mạnh bằng màu
+                    Đỏ (hoặc Xanh dương đậm) để thu hút sự chú ý.</li>
+            </ul>
+        </section>
+
+        <!-- FOOTER -->
+        <footer class="text-center mt-12 text-gray-500 border-t border-gray-200 pt-6">
+            <p>Thiết kế bởi khoinuygn - Portfolio UI/UX Figma. © 2024</p>
+        </footer>
+
+    </div>
+
+</body>
+
+</html>
